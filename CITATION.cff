@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the associated research article when available and this archived research-materials release."
+title: "Research materials for: From AI Principles to Specified Governance Mechanisms: A Comparative Analysis of Five National AI Policy Documents in Africa"
+authors:
+  - family-names: Ezea
+    given-names: "Leonard Ikenna"
+    affiliation: "Department of Computer Science/Informatics, Alex Ekwueme Federal University Ndufu-Alike, Nigeria"
+version: "2.1"
+date-released: "2026-12-01"
+repository-code: "https://github.com/ezeaikenna/african-ai-policy-comparative-study"
