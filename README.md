@@ -4,7 +4,8 @@
 **Author:** Leonard Ikenna Ezea  
 **Affiliation:** Department of Computer Science/Informatics, Alex Ekwueme Federal University Ndufu-Alike, Ebonyi State, Nigeria  
 **Corresponding author:** ezea.ikenna@funai.edu.ng  
-**Materials version:** 2.1
+**Materials version:** 2.1.1  
+**Archived DOI:** https://doi.org/10.5281/zenodo.24717532
 
 ## Purpose and scope
 
@@ -49,17 +50,18 @@ The materials do not report completed second-coder results or inter-coder reliab
 
 ## Data availability
 
-The public repository provides the documentary coding records, codebook, source register and descriptive summary-generation script. The source policy documents remain available from the official government links listed in the repository.
+The documentary coding records, country and dimension summaries, codebook, methodology, data dictionary, primary policy source register and reproducibility script are archived openly on Zenodo: https://doi.org/10.5281/zenodo.24717532. The national policy documents themselves remain available from the official government links listed in the repository.
 
 ## Citation
 
-Please cite the associated research article when published and cite this materials release using the repository's archived version and DOI once a permanent repository record has been created.
+Ezea, L. I. (2026). *Research materials for: From AI Principles to Specified Governance Mechanisms: A Comparative Analysis of Five National AI Policy Documents in Africa* (Version 2.1.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24717532
+
+Please cite the associated research article separately when it is published.
 
 ## Licensing
 
 The research data, coding records, codebook, methodology, data dictionary and associated documentation in this repository are made available under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence.
 
-The Python reproducibility script in the scripts/ directory is distributed under the MIT License.
+The Python reproducibility script in the `scripts/` directory is distributed under the MIT License.
 
 Appropriate attribution to Leonard Ikenna Ezea and the repository should be provided when reusing or adapting these materials.
- Copy section
