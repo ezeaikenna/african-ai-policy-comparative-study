@@ -55,7 +55,7 @@ The public repository provides the documentary coding records, codebook, source 
 
 Please cite the associated research article when published and cite this materials release using the repository's archived version and DOI once a permanent repository record has been created.
 
-Licensing
+## Licensing
 
 The research data, coding records, codebook, methodology, data dictionary and associated documentation in this repository are made available under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence.
 
