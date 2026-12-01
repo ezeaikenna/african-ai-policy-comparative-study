@@ -4,8 +4,9 @@
 **Author:** Leonard Ikenna Ezea  
 **Affiliation:** Department of Computer Science/Informatics, Alex Ekwueme Federal University Ndufu-Alike, Ebonyi State, Nigeria  
 **Corresponding author:** ezea.ikenna@funai.edu.ng  
-**Materials version:** 2.1.1  
-**Archived DOI:** https://doi.org/10.5281/zenodo.24717532
+**Materials version:** 2.1.2  
+**Zenodo DOI (all versions):** https://doi.org/10.5281/zenodo.24717531  
+**Archived version 2.1.1 DOI:** https://doi.org/10.5281/zenodo.24717532
 
 ## Purpose and scope
 
@@ -50,11 +51,11 @@ The materials do not report completed second-coder results or inter-coder reliab
 
 ## Data availability
 
-The documentary coding records, country and dimension summaries, codebook, methodology, data dictionary, primary policy source register and reproducibility script are archived openly on Zenodo: https://doi.org/10.5281/zenodo.24717532. The national policy documents themselves remain available from the official government links listed in the repository.
+The documentary coding records, country and dimension summaries, codebook, methodology, data dictionary, primary policy source register and reproducibility script are archived openly on Zenodo. Cite all versions using the concept DOI: https://doi.org/10.5281/zenodo.24717531. The specific archived v2.1.1 release is available at https://doi.org/10.5281/zenodo.24717532. The national policy documents themselves remain available from the official government links listed in the repository.
 
 ## Citation
 
-Ezea, L. I. (2026). *Research materials for: From AI Principles to Specified Governance Mechanisms: A Comparative Analysis of Five National AI Policy Documents in Africa* (Version 2.1.1) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24717532
+Ezea, L. I. (2026). *Research materials for: From AI Principles to Specified Governance Mechanisms: A Comparative Analysis of Five National AI Policy Documents in Africa* [Research materials]. Zenodo. https://doi.org/10.5281/zenodo.24717531
 
 Please cite the associated research article separately when it is published.
 
